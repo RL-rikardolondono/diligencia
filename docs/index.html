@@ -195,6 +195,7 @@ td.num{white-space:nowrap}
 @media (max-width:600px){.doc .dh{flex-wrap:wrap}.doc .dh .meta{margin-left:0;text-align:left;width:100%}.doc h1{font-size:20px;line-height:1.15}}
 @media (max-width:860px){body:has(.franja-pedido) .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
 </style><script src="https://skynetgenesis.com/pago-exterior.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" id="tema-oscuro-fuente">
 </head><body>
 <div id="app"></div>
 <div id="modal"></div>
@@ -6829,4 +6830,124 @@ const _ctrlPorAprobar75=ctrlPorAprobar;
 ctrlPorAprobar=function(L){try{L=(L||[]).map(a=>{if(a&&a.col==='pagos'){const p=(DB.pagos||[]).find(x=>x.id===a.id);if(p&&p.tipo==='devolucion'){const v=num(p.valor)||valorPend73(p);return Object.assign({},a,{resumen:'Devolución del saldo a favor de '+nomCli(p.clienteId)+' por '+cop(v)})}}return a})}catch(e){}return _ctrlPorAprobar75.call(this,L)};
 window.ctrlPorAprobar=ctrlPorAprobar;
 </script>
+
+<style id="tema-oscuro">
+/* ===== TEMA OSCURO tipo vidrio (10 dic 2026), generado. Para volver al diseño claro, borrar desde aquí hasta FIN TEMA OSCURO. ===== */
+@media screen{
+:root{color-scheme:dark}
+html,body{background:radial-gradient(900px 620px at 18% 4%,rgba(74,155,232,.26),transparent 70%),radial-gradient(900px 700px at 92% 45%,rgba(24,102,176,.20),transparent 70%),#040D1A fixed;color:#E6EEF7}
+body{background:radial-gradient(900px 620px at 18% 4%,rgba(74,155,232,.26),transparent 70%),radial-gradient(900px 700px at 92% 45%,rgba(24,102,176,.20),transparent 70%),#040D1A fixed;color:#E6EEF7}
+a{color:#8FCBFF}
+.top{background:rgba(8,22,40,.94);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand .bt{color:#8FCBFF}
+.brand .bt small{color:#8FCBFF}
+.ofi-logo{background:rgba(255,255,255,.045);border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.ofi-user{color:#A9BACB}
+.top select{background:rgba(8,22,40,.94);border-color:rgba(74,155,232,.24);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .salir{background:rgba(8,22,40,.94);border-color:rgba(74,155,232,.24);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav.menu{background:rgba(8,22,40,.94);border-right-color:rgba(74,155,232,.24);border-bottom-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav.menu button{color:#E6EEF7}
+nav.menu button:hover{background:rgba(8,22,40,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.head p{color:#A9BACB}
+.btn{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn.del{color:#E2A59F}
+.card{background:rgba(255,255,255,.045);border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.kpi .l{color:#A9BACB}
+.kpi .s{color:#A9BACB}
+.tw{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+th{color:#A9BACB;border-bottom-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+td{border-bottom-color:rgba(74,155,232,.24)}
+tr.click:hover td{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.p-rojo{background:rgba(74,155,232,.12);color:#E2A59F}
+.p-amb{background:rgba(255,255,255,.045);color:#CAB68C;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.p-ver{background:rgba(74,155,232,.12);color:#8FCBFF}
+.p-azul{background:rgba(74,155,232,.12);color:#E6EEF7}
+.p-gris{background:rgba(255,255,255,.045);color:#A9BACB;border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.muted{color:#A9BACB}
+.li{border-bottom-color:rgba(74,155,232,.24)}
+.fecha{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.f label{color:#A9BACB}
+.f input,.f select,.f textarea{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.chk{color:#E6EEF7}
+.toolbar input,.toolbar select{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.tabs{border-bottom-color:rgba(74,155,232,.24)}
+.tabs button{color:#E6EEF7;border-color:rgba(74,155,232,.24);background:rgba(8,22,40,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.tabs button.on{color:#8FCBFF}
+.empty{color:#A9BACB}
+.kv dt{color:#A9BACB}
+.rad span{border-bottom-color:rgba(74,155,232,.24)}
+.note{background:rgba(74,155,232,.12)}
+.note.amb{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.modal .box{background:rgba(8,22,40,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.modal .mh .x{color:#A9BACB}
+.doc{background:rgba(255,255,255,.045);color:#E6EEF7;border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.doc h1{color:#8FCBFF}
+.doc .dh .meta{color:#A9BACB}
+.doc th{background:rgba(74,155,232,.12);color:#8FCBFF}
+.doc td,.doc th{border-bottom-color:rgba(74,155,232,.24)}
+.doc .tot{color:#8FCBFF}
+.doc .pie{border-top-color:rgba(74,155,232,.24);color:#A9BACB}
+.doc mark.ph{background:rgba(255,255,255,.045);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.doc h4{color:#8FCBFF}
+.cal{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.cal .dn{background:rgba(255,255,255,.045);color:#A9BACB;border-bottom-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.cal .c{border-right-color:rgba(74,155,232,.24);border-bottom-color:rgba(74,155,232,.24)}
+.cal .c.fuera{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.cal .c.inh{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.cal .ev.ter{background:rgba(74,155,232,.12);color:#E2A59F}
+.cal .ev.otr{background:rgba(255,255,255,.045);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.cal .fest{color:#A9BACB}
+.login .box{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.roles button{border-color:rgba(74,155,232,.24);background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.roles span{color:#A9BACB}
+.bar{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav.menu .mg{color:#A9BACB;border-left-color:rgba(74,155,232,.24)}
+input[type=checkbox]{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+input[type=date],input[type=time],input[type=datetime-local],select{background:rgba(255,255,255,.045);color:#E6EEF7;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card.bloq{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card.bloq h3{color:#A9BACB}
+.card.destacada{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.franja-pedido{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+).join('\n')+' body{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+' +'.vig .an{color:#E6EEF7}
+' +'.vig-av{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+' +'.pill.p-rama{background:rgba(74,155,232,.12);color:#8FCBFF;border-color:rgba(74,155,232,.24)}
+// --- pantalla «Crear la cuenta de mi oficina» --- function vRegistro(h){color:#A9BACB}
+' +'.reg-plan{border-color:rgba(74,155,232,.24);color:#E6EEF7;background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.reg-plan small{color:#A9BACB}
+' +'.reg-plan.on{background:rgba(74,155,232,.12)}
+' +'.alta-barra{background:rgba(8,22,40,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+' +'.alta-barra .alta-txt{color:#E6EEF7}
+' +'.ver13{color:#8FCBFF;background:rgba(74,155,232,.12)}
+' +'.ver13:hover{background:rgba(74,155,232,.12)}
+' +'.man-toc{background:rgba(255,255,255,.045);border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+' +'.man-toc b{color:#8FCBFF}
+' +'.man-toc button{color:#E6EEF7}
+' +'.man-toc button:hover{background:rgba(74,155,232,.12)}
+.man-toc button.p{color:#A9BACB}
+' +'.man-doc{background:rgba(255,255,255,.045);border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+' +'.man-doc h3{color:#8FCBFF;border-bottom-color:rgba(74,155,232,.24)}
+' +'.man-doc .m-paso{background:rgba(74,155,232,.12)}
+.man-doc .m-paso .m-cab{color:#8FCBFF}
+' +'.man-doc .m-imp{background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.man-doc .m-imp .m-cab{color:#D1B58C}
+' +'.man-doc .m-con{background:rgba(74,155,232,.12)}
+.man-doc .m-con .m-cab{color:#8FCBFF}
+.man-doc .m-paso li::marker{color:#8FCBFF}
+.man-doc .m-tabla td{border-bottom-color:rgba(74,155,232,.24)}
+' +'.man-doc .m-q{border-color:rgba(74,155,232,.24)}
+.man-doc .m-q>b{color:#8FCBFF}
+' +'.man-pie{color:#A9BACB;border-top-color:rgba(74,155,232,.24)}
+.man-det{background:rgba(255,255,255,.045);border-color:rgba(74,155,232,.24);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.man-det summary{color:#8FCBFF}
+input,select,textarea{background-color:rgba(255,255,255,.06);color:#E6EEF7;border-color:rgba(74,155,232,.24)}
+input::placeholder,textarea::placeholder{color:#7F93A8}
+select option{background:#0A1A30;color:#E6EEF7}
+h1,h2,h3{letter-spacing:-.3px}
+[style*="background:#fff"],[style*="background: #fff"],[style*="background:white"],[style*="background-color:#fff"],[style*="background:#FFF"],[style*="background:#ffffff"],[style*="background:#F4F8FB"],[style*="background:#f4f8fb"]{background:rgba(255,255,255,.045)!important}
+[style*="color:#1C2B39"],[style*="color:#1c2b39"],[style*="color:#333"],[style*="color:#222"],[style*="color:#000"]{color:#E6EEF7!important}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#040D1A}::-webkit-scrollbar-thumb{background:rgba(74,155,232,.35);border-radius:8px}
+}
+/* ===== FIN TEMA OSCURO ===== */
+</style>
 </body></html>
